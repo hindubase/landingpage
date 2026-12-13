@@ -1,0 +1,25 @@
+// tag, name in English, language name, greeting, typeface
+const greetings = [
+  ['as','Assamese','অসমীয়া','নমস্কাৰ','Bengali'],
+  ['bn','Bengali','বাংলা','নমস্কার','Bengali'],
+  ['brx','Bodo','बड़ो','खुलुमबाय','Devanagari'],
+  ['doi','Dogri','डोगरी','नमस्ते','Devanagari'],
+  ['gu','Gujarati','ગુજરાતી','નમસ્તે','Gujarati'],
+  ['hi','Hindi','हिन्दी','नमस्ते','Devanagari'],
+  ['kn','Kannada','ಕನ್ನಡ','ನಮಸ್ಕಾರ','Kannada'],
+  ['ks','Kashmiri','کٲشُر','نَمَسکار','Arabic'],
+  ['kok','Konkani','कोंकणी','नमस्कार','Devanagari'],
+  ['mai','Maithili','मैथिली','प्रणाम','Devanagari'],
+  ['ml','Malayalam','മലയാളം','നമസ്കാരം','Malayalam'],
+  ['mni-Mtei','Manipuri','ꯃꯤꯇꯩ ꯂꯣꯟ','ꯈꯨꯔꯨꯝꯖꯔꯤ','MeeteiMayek'],
+  ['mr','Marathi','मराठी','नमस्कार','Devanagari'],
+  ['ne','Nepali','नेपाली','नमस्ते','Devanagari'],
+  ['or','Odia','ଓଡ଼ିଆ','ନମସ୍କାର','Oriya'],
+  ['pa','Punjabi','ਪੰਜਾਬੀ','ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ','Gurmukhi'],
+  ['sa','Sanskrit','संस्कृतम्','नमो नमः','Devanagari'],
+  ['sat','Santali','ᱥᱟᱱᱛᱟᱲᱤ','ᱡᱚᱦᱟᱨ','OlChiki'],
+  ['sd','Sindhi','سنڌي','نَمَستي','Arabic'],
+  ['ta','Tamil','தமிழ்','வணக்கம்','Tamil'],
+  ['te','Telugu','తెలుగు','నమస్కారం','Telugu'],
+  ['ur','Urdu','اردو','آداب','Arabic']
+].map(([tag, name, native, greeting, font]) => ({tag, name, native, greeting, font, direction: font === 'Arabic' ? 'rtl' : 'ltr'}));
